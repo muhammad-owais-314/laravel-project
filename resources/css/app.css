@@ -1,0 +1,221 @@
+/* @import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+} */
+
+@import 'node_modules/bootstrap/dist/css/bootstrap.css';
+
+
+:root {
+    --black-base: #080808;
+    --black-card: #121212;
+    --gold-main: #d4af37;
+    --gold-soft: #f3e5ab;
+    --gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    --text-muted-gold: #a39e93;
+}
+
+/* Deep Matte Black Background with Subtle Gold Glow */
+body.luxury-bg {
+    background-color: var(--black-base) !important;
+    background-image:
+        radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.12), transparent 40%),
+        radial-gradient(circle at 10% 80%, rgba(212, 175, 55, 0.06), transparent 40%) !important;
+    color: #f5f5f5 !important;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* Brand & Headings */
+.brand-logo {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+    color: #ffffff !important;
+}
+
+.luxury-heading {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+.gold-text {
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.text-gold {
+    color: var(--gold-main) !important;
+}
+
+.text-muted-gold {
+    color: var(--text-muted-gold) !important;
+}
+
+/* Navbar */
+.gold-nav {
+    background: rgba(8, 8, 8, 0.88) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.gold-nav .nav-link {
+    color: #d4d4d4 !important;
+    transition: color 0.3s ease;
+}
+
+.gold-nav .nav-link:hover,
+.gold-nav .nav-link.active {
+    color: var(--gold-main) !important;
+}
+
+/* Gold Buttons */
+.btn-gold-solid {
+    background: var(--gold-gradient);
+    color: #0a0a0a !important;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-gold-solid:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.35);
+}
+
+.btn-gold-outline {
+    border: 1px solid var(--gold-main);
+    color: var(--gold-main) !important;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-gold-outline:hover {
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--gold-soft) !important;
+}
+
+/* Status Pill */
+.gold-pill {
+    background: rgba(212, 175, 55, 0.1);
+    color: var(--gold-soft);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.gold-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--gold-main);
+    border-radius: 50%;
+    display: inline-block;
+    animation: goldPulse 1.6s infinite;
+}
+
+@keyframes goldPulse {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.8); }
+    70% { box-shadow: 0 0 0 8px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+/* Right Side Hero Spec Card */
+.spec-card {
+    background: linear-gradient(145deg, #141414, #0d0d0d);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+}
+
+.badge-edition {
+    position: absolute;
+    top: -12px;
+    right: 24px;
+    background: var(--gold-gradient);
+    color: #000;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 14px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+
+.spec-item {
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+/* Bento Grid Cards */
+.gold-card {
+    background: var(--black-card) !important;
+    border: 1px solid rgba(212, 175, 55, 0.18) !important;
+    transition: all 0.3s ease;
+}
+
+.gold-card-featured {
+    background: linear-gradient(145deg, #16140f, #111111) !important;
+}
+
+.gold-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-main) !important;
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.15);
+}
+
+/* Footer */
+.gold-footer {
+    background: #060606 !important;
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+}
+/* Navbar & Drawer Black & Gold Styling */
+.bg-black-luxury {
+    background-color: rgba(8, 8, 8, 0.94) !important;
+    backdrop-filter: blur(12px);
+}
+
+.bg-dark-card {
+    background-color: #121212 !important;
+}
+
+.border-gold {
+    border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+.navbar .nav-link {
+    color: #e5e5e5 !important;
+    transition: color 0.25s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #d4af37 !important;
+}
+
+/* Dropdown Menu Hover */
+.menu-item:hover {
+    background-color: rgba(212, 175, 55, 0.15) !important;
+    color: #d4af37 !important;
+}
+
+/* Search Input Focus */
+.navbar .form-control::placeholder {
+    color: #8c8577;
+}
+
+.navbar .form-control:focus {
+    background-color: #141414;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+    color: #ffffff;
+}
+
+.img{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
