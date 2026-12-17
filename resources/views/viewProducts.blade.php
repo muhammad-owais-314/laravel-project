@@ -8,6 +8,8 @@
 </head>
 <body>
 
+    {{-- // Array ka adar ak sa zada array ho to ya wala method sa print hota ha  --}}
+{{--
 <h1>Product Details</h1>
 @foreach ( $prod as $item )
 
@@ -18,9 +20,22 @@
 @endforeach
 
 <hr>
-<p>{{$prod[1]['prodName']}}</p>
+<p>{{$prod[1]['prodName']}}</p> --}}
 
 
+{{-- // single array ho to aasay print hota ha --}}
+
+<h1>Product Details</h1>
+@foreach ( $prod as $item )
+
+<p>{{ $item }}</p>
+<p>{{ $item }}</p>
+<p>{{ $item}}</p>
+
+@endforeach
+
+<hr>
+<p>{{$item}}</p>
 
 
 

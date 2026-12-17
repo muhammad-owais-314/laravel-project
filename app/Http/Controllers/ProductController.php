@@ -12,16 +12,20 @@ public function viewProducts()
 {
 
 $prod = [
-    [
-    'prodName' => 'keyboard',
+//     [
+//     'prodName' => 'keyboard',
+//     'prodPrice' => '4500',
+//     'prodDesc' => 'Dell gaming keyboard for pubgi lover',
+// ],
+//   [
+//     'prodName' => 'mouse',
+//     'prodPrice' => '400',
+//     'prodDesc' => 'Dell gaming mouse for pubgi lover',
+// ]
+ 'prodName' => 'keyboard',
     'prodPrice' => '4500',
     'prodDesc' => 'Dell gaming keyboard for pubgi lover',
-],
-  [
-    'prodName' => 'mouse',
-    'prodPrice' => '400',
-    'prodDesc' => 'Dell gaming mouse for pubgi lover',
-]
+
 ];
 
 return view('viewProducts',["prod" => $prod]);
